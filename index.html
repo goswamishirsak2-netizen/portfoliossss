@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shirsak Goswami - Aspiring Frontend Developer, Python Learner, and AI Enthusiast. Explore my portfolio, projects, skills, and learning journey.">
+  <meta name="keywords" content="Shirsak Goswami, Frontend Developer, Web Development, HTML, CSS, JavaScript, Python, AI Enthusiast, Student Portfolio">
+  <meta name="author" content="Shirsak Goswami">
+  <meta name="theme-color" content="#081B1B">
+
+  <title>Shirsak Goswami | Aspiring Frontend Developer & AI Enthusiast</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Background Particle Canvas & Ambient Radial Glows -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="ambient-glow ambient-glow-1"></div>
+  <div class="ambient-glow ambient-glow-2"></div>
+  <div class="ambient-glow ambient-glow-3"></div>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">SHIRSAK<span>.DEV</span></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar">
+    <div class="container">
+      <a href="#hero" class="nav-logo">
+        <div class="logo-badge">SG</div>
+        <div class="logo-text">Shirsak<span>.Goswami</span></div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero section">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Left Hero Content -->
+        <div class="hero-content">
+          <div class="section-pill hero-badge">
+            <i class="fas fa-sparkles"></i> Welcome to My Portfolio
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="name-highlight">Shirsak Goswami</span>
+          </h1>
+
+          <h2 class="hero-subtitle">
+            <span id="typewriter-text">Aspiring Frontend Developer</span><span class="typewriter-cursor"></span>
+          </h2>
+
+          <p class="hero-description">
+            I'm currently learning HTML, CSS, JavaScript, Python, and AI tools. I enjoy building modern, responsive websites and continuously improving my skills through practical projects.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-rocket"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fas fa-envelope"></i> Contact Me
+            </a>
+          </div>
+
+          <div class="hero-stats-mini">
+            <div class="stat-mini-item">
+              <span class="stat-mini-number">100%</span>
+              <span class="stat-mini-label">Dedication to Learning</span>
+            </div>
+            <div class="stat-mini-item">
+              <span class="stat-mini-number">5+</span>
+              <span class="stat-mini-label">Core Tech Stack</span>
+            </div>
+            <div class="stat-mini-item">
+              <span class="stat-mini-number">1st</span>
+              <span class="stat-mini-label">Major Web Launch</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Visual: Animated Tech Glass Card -->
+        <div class="hero-visual">
+          <div class="floating-orb orb-1"></div>
+          <div class="floating-orb orb-2"></div>
+
+          <div class="hero-glass-card" id="hero-glass-card">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <div class="window-dot dot-red"></div>
+                <div class="window-dot dot-yellow"></div>
+                <div class="window-dot dot-green"></div>
+              </div>
+              <div class="window-title">
+                <i class="fas fa-code"></i> shirsak_developer.js
+              </div>
+            </div>
+
+            <!-- Floating Tech Badges -->
+            <div class="tech-badges-grid">
+              <div class="tech-badge-item">
+                <i class="fab fa-html5 badge-icon" style="color: #E34F26;"></i>
+                <span class="badge-name">HTML5</span>
+              </div>
+              <div class="tech-badge-item">
+                <i class="fab fa-css3-alt badge-icon" style="color: #1572B6;"></i>
+                <span class="badge-name">CSS3</span>
+              </div>
+              <div class="tech-badge-item">
+                <i class="fab fa-js badge-icon" style="color: #F7DF1E;"></i>
+                <span class="badge-name">JavaScript</span>
+              </div>
+              <div class="tech-badge-item">
+                <i class="fab fa-python badge-icon" style="color: #3776AB;"></i>
+                <span class="badge-name">Python 🐍</span>
+              </div>
+              <div class="tech-badge-item">
+                <i class="fas fa-brain badge-icon" style="color: #00D4C7;"></i>
+                <span class="badge-name">AI Tools ✨</span>
+              </div>
+              <div class="tech-badge-item">
+                <i class="fab fa-github badge-icon" style="color: #FFFFFF;"></i>
+                <span class="badge-name">Git & GitHub</span>
+              </div>
+            </div>
+
+            <!-- Code Preview Box -->
+            <div class="code-box">
+              <div class="code-line">
+                <span class="line-num">1</span>
+                <span><span class="code-keyword">const</span> <span class="code-var">developer</span> = {</span>
+              </div>
+              <div class="code-line">
+                <span class="line-num">2</span>
+                <span>&nbsp;&nbsp;name: <span class="code-str">'Shirsak Goswami'</span>,</span>
+              </div>
+              <div class="code-line">
+                <span class="line-num">3</span>
+                <span>&nbsp;&nbsp;role: <span class="code-str">'Frontend & AI Student'</span>,</span>
+              </div>
+              <div class="code-line">
+                <span class="line-num">4</span>
+                <span>&nbsp;&nbsp;passions: [<span class="code-str">'Web Dev'</span>, <span class="code-str">'Python'</span>, <span class="code-str">'AI'</span>],</span>
+              </div>
+              <div class="code-line">
+                <span class="line-num">5</span>
+                <span>&nbsp;&nbsp;status: <span class="code-str">'Building modern websites 🚀'</span></span>
+              </div>
+              <div class="code-line">
+                <span class="line-num">6</span>
+                <span>};</span>
+              </div>
+              <div class="code-line">
+                <span class="line-num">7</span>
+                <span><span class="code-comment">// Continuously learning and improving!</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-pill">About Me</div>
+        <h2 class="section-title">Passionate About <span class="gradient-text">Web & AI Tech</span></h2>
+        <p class="section-subtitle">A glimpse into my background, learning mindset, and developer goals.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Main Bio Glass Card -->
+        <div class="glass-card about-card-main">
+          <div class="about-text">
+            <p>
+              Hello! I'm <strong>Shirsak Goswami</strong>, a student deeply passionate about Web Development, Python programming, and Artificial Intelligence.
+            </p>
+            <p>
+              My coding journey started with a fascination for how beautiful websites are crafted. I enjoy learning step-by-step, building solid foundations in <strong>HTML5, CSS3, and JavaScript</strong>, while expanding my knowledge into <strong>Python scripting</strong> and modern <strong>AI development tools</strong>.
+            </p>
+            <p>
+              I take pride in creating clean, responsive, and visually appealing web interfaces. My goal is to grow into a skilled developer capable of building impactful real-world applications that combine frontend elegance with intelligent features.
+            </p>
+          </div>
+        </div>
+
+        <!-- Highlights Grid -->
+        <div class="about-highlights-grid">
+          <div class="glass-card highlight-card">
+            <div class="highlight-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3 class="highlight-title">Dedicated Student</h3>
+            <p class="highlight-desc">Constantly learning core computer science, web standards, and coding fundamentals.</p>
+          </div>
+
+          <div class="glass-card highlight-card">
+            <div class="highlight-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3 class="highlight-title">Practical Builder</h3>
+            <p class="highlight-desc">Learning by doing—creating real web projects like the 5 Star Chocolate landing page.</p>
+          </div>
+
+          <div class="glass-card highlight-card">
+            <div class="highlight-icon"><i class="fas fa-robot"></i></div>
+            <h3 class="highlight-title">AI Enthusiast</h3>
+            <p class="highlight-desc">Exploring how AI tools and LLMs can enhance development workflows and user experience.</p>
+          </div>
+
+          <div class="glass-card highlight-card">
+            <div class="highlight-icon"><i class="fas fa-paint-brush"></i></div>
+            <h3 class="highlight-title">UI & UX Focused</h3>
+            <p class="highlight-desc">Obsessed with sleek glassmorphism, responsive grids, dark mode UIs, and smooth animations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-pill">My Skills</div>
+        <h2 class="section-title">Technical <span class="gradient-text">Toolkit</span></h2>
+        <p class="section-subtitle">Technologies and core skills I am actively learning and applying in my projects.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill 1: HTML -->
+        <div class="glass-card skill-card">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper" style="color: #E34F26;">
+              <i class="fab fa-html5"></i>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <h3 class="skill-title">HTML5</h3>
+          <div class="skill-meter-container">
+            <div class="meter-label-row">
+              <span>Semantics & SEO</span>
+              <span>90%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-percentage="90%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 2: CSS -->
+        <div class="glass-card skill-card">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper" style="color: #1572B6;">
+              <i class="fab fa-css3-alt"></i>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <h3 class="skill-title">CSS3</h3>
+          <div class="skill-meter-container">
+            <div class="meter-label-row">
+              <span>Flexbox, Grid & Animations</span>
+              <span>85%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-percentage="85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 3: JavaScript -->
+        <div class="glass-card skill-card">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper" style="color: #F7DF1E;">
+              <i class="fab fa-js"></i>
+            </div>
+            <span class="skill-badge">Intermediate</span>
+          </div>
+          <h3 class="skill-title">JavaScript</h3>
+          <div class="skill-meter-container">
+            <div class="meter-label-row">
+              <span>ES6+, DOM & Interactivity</span>
+              <span>75%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-percentage="75%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 4: Python -->
+        <div class="glass-card skill-card">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper" style="color: #3776AB;">
+              <i class="fab fa-python"></i>
+            </div>
+            <span class="skill-badge">Learning</span>
+          </div>
+          <h3 class="skill-title">Python</h3>
+          <div class="skill-meter-container">
+            <div class="meter-label-row">
+              <span>Syntax, Logic & Scripts</span>
+              <span>65%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-percentage="65%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 5: Responsive Design -->
+        <div class="glass-card skill-card">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper" style="color: #00D4C7;">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <h3 class="skill-title">Responsive Design</h3>
+          <div class="skill-meter-container">
+            <div class="meter-label-row">
+              <span>Mobile-First Layouts</span>
+              <span>90%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-percentage="90%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 6: Git & GitHub -->
+        <div class="glass-card skill-card">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper" style="color: #F05032;">
+              <i class="fab fa-git-alt"></i>
+            </div>
+            <span class="skill-badge">Intermediate</span>
+          </div>
+          <h3 class="skill-title">Git & GitHub</h3>
+          <div class="skill-meter-container">
+            <div class="meter-label-row">
+              <span>Version Control & Commits</span>
+              <span>70%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-percentage="70%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 7: AI Tools -->
+        <div class="glass-card skill-card">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper" style="color: #A855F7;">
+              <i class="fas fa-wand-magic-sparkles"></i>
+            </div>
+            <span class="skill-badge">Active</span>
+          </div>
+          <h3 class="skill-title">AI Tools</h3>
+          <div class="skill-meter-container">
+            <div class="meter-label-row">
+              <span>Prompting & Workflows</span>
+              <span>80%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-percentage="80%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 8: UI/UX Basics -->
+        <div class="glass-card skill-card">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper" style="color: #22D3EE;">
+              <i class="fas fa-palette"></i>
+            </div>
+            <span class="skill-badge">Intermediate</span>
+          </div>
+          <h3 class="skill-title">UI/UX Basics</h3>
+          <div class="skill-meter-container">
+            <div class="meter-label-row">
+              <span>Glassmorphism & Contrast</span>
+              <span>75%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-percentage="75%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-pill">Portfolio</div>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Real-world applications and web projects built during my learning journey.</p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="projects-filter-bar">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="frontend">Frontend Web</button>
+        <button class="filter-btn" data-filter="python-ai">Python & AI</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: 5 Star Chocolate Website -->
+        <div class="glass-card project-card" data-category="frontend">
+          <div class="project-banner-visual banner-chocolate">
+            <div class="banner-icon">🍫</div>
+            <div class="project-status-badge status-completed">
+              <span class="status-dot"></span> Completed
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">🍫 5 Star Chocolate Website</h3>
+            <p class="project-desc">
+              A modern, responsive landing page inspired by the 5 Star chocolate brand. Built using HTML, CSS, and JavaScript with smooth animations and a premium UI.
+            </p>
+
+            <div class="project-tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Responsive UI</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-primary trigger-modal-demo">
+                <i class="fas fa-eye"></i> Live Demo
+              </button>
+              <a href="https://github.com/shirsak-goswami" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="fab fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Personal Portfolio -->
+        <div class="glass-card project-card" data-category="frontend">
+          <div class="project-banner-visual banner-portfolio">
+            <div class="banner-icon">⚡</div>
+            <div class="project-status-badge status-progress">
+              <span class="status-dot"></span> Current Project
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Personal Developer Portfolio</h3>
+            <p class="project-desc">
+              A world-class, dark-turquoise glassmorphism developer portfolio showcasing my skills, learning roadmap, and project catalog with smooth micro-animations.
+            </p>
+
+            <div class="project-tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Glassmorphism</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="#hero" class="btn btn-primary">
+                <i class="fas fa-globe"></i> View Site
+              </a>
+              <a href="https://github.com/shirsak-goswami" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Coming Soon -->
+        <div class="glass-card project-card" data-category="python-ai">
+          <div class="project-banner-visual banner-comingsoon">
+            <div class="banner-icon">🤖</div>
+            <div class="project-status-badge status-coming">
+              <span class="status-dot"></span> Coming Soon
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">AI & Python Smart Web Tool</h3>
+            <p class="project-desc">
+              An upcoming project combining Python backend logic and AI API integrations with a slick modern frontend interface. Stay tuned!
+            </p>
+
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">AI APIs</span>
+              <span class="tech-tag">HTML/CSS</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-secondary" disabled style="opacity: 0.6; cursor: not-allowed; width: 100%;">
+                <i class="fas fa-clock"></i> In Development
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learning Journey Section -->
+  <section id="journey" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-pill">Learning Journey</div>
+        <h2 class="section-title">Milestones & <span class="gradient-text">Progress</span></h2>
+        <p class="section-subtitle">A step-by-step roadmap of concepts I've mastered and what I'm currently exploring.</p>
+      </div>
+
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+
+        <!-- Step 1 -->
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-icon">✔</span>
+              <h3 class="timeline-title">HTML Foundation</h3>
+            </div>
+            <p class="timeline-desc">Mastered HTML5 semantic elements, forms, accessibility basics, and page structure.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-icon">✔</span>
+              <h3 class="timeline-title">CSS Mastery</h3>
+            </div>
+            <p class="timeline-desc">Mastered CSS flexbox, grid, glassmorphism UI, custom variables, and smooth animations.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-icon">✔</span>
+              <h3 class="timeline-title">JavaScript Interactivity</h3>
+            </div>
+            <p class="timeline-desc">Learned ES6+ syntax, DOM manipulation, event listeners, arrays, and interactive UI logic.</p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-icon">✔</span>
+              <h3 class="timeline-title">Responsive Design</h3>
+            </div>
+            <p class="timeline-desc">Building mobile-first layouts that adapt perfectly to desktop, tablet, and mobile screens.</p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-icon">✔</span>
+              <h3 class="timeline-title">First Web Launch</h3>
+            </div>
+            <p class="timeline-desc">Designed and built the 5 Star Chocolate landing page project with premium UI elements.</p>
+          </div>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="timeline-item">
+          <div class="timeline-node"></div>
+          <div class="glass-card timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-icon">✔</span>
+              <h3 class="timeline-title">Learning Python</h3>
+            </div>
+            <p class="timeline-desc">Exploring Python syntax, functions, logic statements, and basic automation scripts.</p>
+          </div>
+        </div>
+
+        <!-- Active Step 7 -->
+        <div class="timeline-item">
+          <div class="timeline-node active-node"></div>
+          <div class="glass-card timeline-card" style="border-color: var(--accent-primary); box-shadow: 0 0 20px var(--accent-glow);">
+            <div class="timeline-header">
+              <span class="timeline-icon" style="color: var(--accent-secondary);">🚀</span>
+              <h3 class="timeline-title">Exploring AI & Web Dev</h3>
+            </div>
+            <p class="timeline-desc">Currently learning AI tool integrations, LLM workflows, and modern web application patterns.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-pill">Services</div>
+        <h2 class="section-title">What I Can <span class="gradient-text">Build For You</span></h2>
+        <p class="section-subtitle">Beginner-friendly, clean, and reliable website development solutions.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-box"><i class="fas fa-code"></i></div>
+          <h3 class="service-title">Frontend Website Development</h3>
+          <p class="service-desc">Clean, semantic HTML5, CSS3, and JavaScript code for custom static websites.</p>
+          <ul class="service-checklist">
+            <li>Valid & semantic HTML structure</li>
+            <li>Custom CSS design system</li>
+            <li>Vanilla JavaScript interactivity</li>
+          </ul>
+          <button class="btn btn-secondary service-inquire-btn" data-service="Frontend Development" style="margin-top: auto;">
+            Inquire Now
+          </button>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-box"><i class="fas fa-mobile-alt"></i></div>
+          <h3 class="service-title">Responsive Landing Pages</h3>
+          <p class="service-desc">High-converting landing pages inspired by Apple & Stripe that look great on any screen.</p>
+          <ul class="service-checklist">
+            <li>Mobile-first responsive design</li>
+            <li>Smooth animations & micro-interactions</li>
+            <li>Fast loading & optimized images</li>
+          </ul>
+          <button class="btn btn-secondary service-inquire-btn" data-service="Responsive Landing Page" style="margin-top: auto;">
+            Inquire Now
+          </button>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-box"><i class="fas fa-user-astronaut"></i></div>
+          <h3 class="service-title">Portfolio Websites</h3>
+          <p class="service-desc">Sleek personal portfolios for students, freelancers, and developers to showcase work.</p>
+          <ul class="service-checklist">
+            <li>Dark Turquoise & Glassmorphism themes</li>
+            <li>Interactive project showcases</li>
+            <li>Contact forms & social integration</li>
+          </ul>
+          <button class="btn btn-secondary service-inquire-btn" data-service="Portfolio Website" style="margin-top: auto;">
+            Inquire Now
+          </button>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-box"><i class="fas fa-paint-roller"></i></div>
+          <h3 class="service-title">Website Redesign</h3>
+          <p class="service-desc">Transforming old, outdated web layouts into modern, luxurious, dark-themed UIs.</p>
+          <ul class="service-checklist">
+            <li>Modern dark mode styling</li>
+            <li>Improved visual hierarchy</li>
+            <li>Enhanced mobile usability</li>
+          </ul>
+          <button class="btn btn-secondary service-inquire-btn" data-service="Website Redesign" style="margin-top: auto;">
+            Inquire Now
+          </button>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-box"><i class="fas fa-microchip"></i></div>
+          <h3 class="service-title">AI-Assisted Web Development</h3>
+          <p class="service-desc">Utilizing state-of-the-art AI coding tools to accelerate front-end building & debugging.</p>
+          <ul class="service-checklist">
+            <li>Accelerated project delivery</li>
+            <li>Clean AI-assisted refactoring</li>
+            <li>Modern web standard compliance</li>
+          </ul>
+          <button class="btn btn-secondary service-inquire-btn" data-service="AI-Assisted Web Dev" style="margin-top: auto;">
+            Inquire Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-pill">Contact</div>
+        <h2 class="section-title">Let's Connect & <span class="gradient-text">Collaborate</span></h2>
+        <p class="section-subtitle">Have a project idea, question, or opportunity? Feel free to reach out!</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Quick Contact Info Cards -->
+        <div class="contact-info-cards">
+          <a href="mailto:shirsak.goswami@example.com" class="glass-card social-card">
+            <div class="social-icon-wrapper"><i class="fas fa-envelope"></i></div>
+            <div class="social-details">
+              <span class="social-platform">Email</span>
+              <span class="social-handle">shirsak.goswami@example.com</span>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com/in/shirsak-goswami" target="_blank" rel="noopener noreferrer" class="glass-card social-card">
+            <div class="social-icon-wrapper"><i class="fab fa-linkedin-in"></i></div>
+            <div class="social-details">
+              <span class="social-platform">LinkedIn</span>
+              <span class="social-handle">Shirsak Goswami</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/shirsak-goswami" target="_blank" rel="noopener noreferrer" class="glass-card social-card">
+            <div class="social-icon-wrapper"><i class="fab fa-github"></i></div>
+            <div class="social-details">
+              <span class="social-platform">GitHub</span>
+              <span class="social-handle">@shirsak-goswami</span>
+            </div>
+          </a>
+
+          <a href="https://instagram.com/shirsak_goswami" target="_blank" rel="noopener noreferrer" class="glass-card social-card">
+            <div class="social-icon-wrapper"><i class="fab fa-instagram"></i></div>
+            <div class="social-details">
+              <span class="social-platform">Instagram</span>
+              <span class="social-handle">@shirsak_goswami</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="glass-card contact-form-card">
+          <form id="contact-form" class="contact-form">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" id="name" class="form-input" placeholder="e.g. Alex Smith" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Your Email</label>
+                <input type="email" id="email" class="form-input" placeholder="e.g. alex@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" class="form-input" placeholder="e.g. Web Development Inquiry">
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea id="message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        © 2026 <span>Shirsak Goswami</span>. All Rights Reserved.
+      </p>
+      <p class="footer-text">
+        Designed & Developed using <span>HTML, CSS & JavaScript</span>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-Top Button -->
+  <button id="back-to-top" aria-label="Scroll back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- 5 Star Chocolate Project Interactive Preview Modal -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="glass-card modal-container">
+      <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+      
+      <div style="text-align: center; margin-bottom: 1.5rem;">
+        <span style="font-size: 3rem;">🍫</span>
+        <h2 style="font-family: var(--font-heading); color: var(--text-primary); margin-top: 0.5rem;">5 Star Chocolate Landing Page</h2>
+        <span class="skill-badge" style="margin-top: 0.5rem; display: inline-block;">Completed Project</span>
+      </div>
+
+      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
+        A modern, responsive landing page inspired by the iconic 5 Star chocolate brand. Designed with vibrant caramel & chocolate color gradients, smooth hover triggers, product showcase cards, and a sleek responsive navigation layout.
+      </p>
+
+      <div style="margin-bottom: 1.5rem;">
+        <h4 style="color: var(--accent-primary); font-family: var(--font-heading); margin-bottom: 0.6rem;">Key Features:</h4>
+        <ul style="color: var(--text-secondary); padding-left: 1.2rem; line-height: 1.6;">
+          <li>Interactive product banner with micro-animations</li>
+          <li>Responsive flexbox layout for mobile and desktop screens</li>
+          <li>Custom CSS keyframes for caramel swirl glow effects</li>
+          <li>Clean semantic HTML markup & structured stylesheet</li>
+        </ul>
+      </div>
+
+      <div style="display: flex; gap: 1rem;">
+        <a href="https://github.com/shirsak-goswami" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="flex: 1;">
+          <i class="fab fa-github"></i> View GitHub Code
+        </a>
+        <button class="btn btn-secondary modal-close-btn-action" onclick="document.getElementById('project-modal').classList.remove('active'); document.body.style.overflow = 'auto';" style="flex: 1;">
+          Close Preview
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Entry Point -->
+  <script src="js/main.js"></script>
+</body>
+</html>
